@@ -1,0 +1,166 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;  
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+    background-color: #f6f645;
+}
+main{
+    width: 100%;
+    background-color: #f6f645;
+}
+nav{
+    color: black;
+    font-style: normal;
+    padding: 30px 110px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .part2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+nav h2{
+    font-size: 20px;
+    font-weight: 100px;
+}
+nav a{
+    font-size: 20px;
+    color: black;
+    font-weight: 500px;
+    text-decoration: none;
+}
+section{
+    background-color: none;
+     padding: 60px 100px;
+}
+section .hero-text1{
+    background-color: none;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.hero-text1 h1{
+     font-size: 170px;
+     text-transform: uppercase;
+     line-height: 100px;
+     font-family: Arial;
+     font-weight: 900;
+}
+.hero-text1 .video{
+    height: 75px;
+    width: 400px;
+    background-color: black;
+    border-radius: 130px; 
+    margin-top: 5px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1769293785689-f8f17e6cb4e7?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDZ8Q0R3dXdYSkFiRXd8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    padding: 5px;
+}
+.video .play{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR18Zp8oq95ayhr6DKVra_eZ4ErBH2vg5Ts0g&s);
+    background-size: cover;
+    background-color: black;
+    border: 2px solid rgb(199, 38, 199);
+}
+section .hero-text2{
+    background-color: none;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;  
+}
+.hero-text2 p{
+     font-size: 20px;
+     width: 500px;
+     text-transform: none;
+     font-weight: 500px;
+    /* line-height: 100px;
+     font-family: Arial;
+     font-weight: 900;*/
+     padding: 10px 0px;   
+}
+.hero-text2 h1{
+    font-size: 170px;
+     text-transform: uppercase;
+     line-height: 100px;
+     font-family: Arial;
+     font-weight: 900; 
+     padding: 40px 0px;
+}
+
+section .dot{
+    background-color: none;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+}
+span{
+    font-size: 130px;
+    text-transform: uppercase;
+     line-height: 100px;
+     font-family: normal;
+     font-weight: 900;
+     padding: 10px 0px;
+        
+}
+
+.image{
+    height: 500px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 100px;
+    width: 1450px;
+    margin-left: 30px;
+    margin-top: 30px;
+    background-color: white;
+    background-size: cover;
+    background-position: center;
+    background-image: cross-fade(20px);
+    background-image: url(https://das-grune.barvian.me/_app/immutable/assets/ballerina.5ea93aa5.jpg);
+}
+
+.agency {
+    display: flex;
+    gap: 25px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-left: 5px;
+    padding-right: 5px;
+
+
+    border: 1px solid #2b2b2b;
+    border-radius: 70px;
+    box-sizing: border-box; 
+
+    background-color: transparent;
+
+    color: #2b2b2b;
+    font-size: 16px;
+    font-weight: 400;
+
+    cursor: pointer;
+
+}
+
+.badge .icon {
+    font-size: 18px;
+}
+
