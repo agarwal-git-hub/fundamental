@@ -1,52 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Basic SEO -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    
+    <title>Das Geune | Creative Digital Design & Branding Agency</title>
+    
+    <meta name="description" content="Das Geune is a world-class creative digital agency specializing in branding, visual communication, and innovative digital experiences that bring ideas to life.">
+    
+    <meta name="keywords" content="Digital Agency, Creative Design, Branding Agency, Web Design, Visual Communication, Digital Marketing">
+    
+    <meta name="author" content="Das Geune">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (Facebook, LinkedIn) -->
+    <meta property="og:title" content="Das Geune | Creative Digital Design Agency">
+    <meta property="og:description" content="We digitize ideas through powerful design and visual communication. Award-winning creative agency 2022.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.dasgeune.com">
+    <meta property="og:image" content="https://www.dasgeune.com/preview.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Das Geune | Creative Digital Agency">
+    <meta name="twitter:description" content="The art of visual communication impacting the world through design.">
+    <meta name="twitter:image" content="https://www.dasgeune.com/preview.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Styles -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Das Geune",
+      "url": "https://www.dasgeune.com",
+      "logo": "https://www.dasgeune.com/logo.png",
+      "sameAs": [
+        "https://www.facebook.com/",
+        "https://www.instagram.com/",
+        "https://www.linkedin.com/"
+      ]
+    }
+    </script>
 </head>
+
 <body>
-    <main>
-        <nav>
-          <h2 >Das Geune </h2>  
-          <div class="part2">
-            <a href="#">About Us</a>
-            <a href="#">Project</a>
-            <a href="#">Servicod</a>
-            <a href="#">let's Talk</a>
-          </div>
-        </nav>
-        <section>
-            <div class="dot">
-            <span> ..<span>
-            </div>
-         <div class="hero-text1">
-            <h1> Digitize</h1> 
-             <div class="video">
-                <div class="play">  
-                </div>
-             </div>
-         </div>  
-        <div class="hero-text2">
-            <h1>IDEAS</h1>
-            <p> The art of visual communication, creatively impacting the world around us-one good design at a time, design like you mean it!</p>
+
+<header>
+    <nav aria-label="Main Navigation">
+        <h1 class="logo">Das Geune</h1>
+        
+        <div class="nav-links">
+            <a href="#about">About Us</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Let's Talk</a>
         </div>
-         <div class="agency">
+    </nav>
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+        
+        <div class="hero-text">
+            <h2 id="hero-heading">Digitize Your Ideas</h2>
+            <p>
+                The art of visual communication, creatively impacting the world around us — 
+                one powerful design at a time. Design like you mean it.
+            </p>
+        </div>
+
+        <div class="video">
+            <button class="play" aria-label="Play introduction video"></button>
+        </div>
+
+        <div class="agency-badges">
             <div class="badge">
-        <span class="icon">👑2022 Best Agency</span>
-    </div>
-    <div class="badge">
-        <span class="icon">🌐World Class Agency</span>
-    </div>
-</div>
+                <span>👑 2022 Best Agency Award</span>
+            </div>
+            <div class="badge">
+                <span>🌐 World-Class Creative Agency</span>
+            </div>
+        </div>
 
+    </section>
 
-        </section>
-         <div class="image">
-            
-         </div>
+    <!-- Image Section -->
+    <section class="featured-image">
+        <img src="hero-image.jpg" 
+             alt="Creative team working on digital design and branding project"
+             loading="lazy">
+    </section>
 
-    </main>
+</main>
+
+<footer>
+    <section id="contact">
+        <h2>Contact Das Geune</h2>
+        <p>Email: info@dasgeune.com</p>
+        <p>© 2026 Das Geune. All Rights Reserved.</p>
+    </section>
+</footer>
+
 </body>
 </html>
